@@ -8,6 +8,14 @@ An all-in-one **100% Free & Local TikTok Animation Studio Plugin** by **Enrai (`
 
 Turn any uploaded **TTS / voiceover audio** (or plain text idea) into a finished **`1080×1920` (9:16 TikTok / YouTube Shorts / Reels)** MP4 video rendered locally on your PC with `Three.js`, headless Chrome, and `Remotion` — **zero paid APIs, zero watermarks, zero AI video generator subscriptions**.
 
+## Tutorial & Demo
+
+Watch the full step-by-step tutorial and demo on YouTube:
+
+[![Cara Bikin Video Animasi Roblox 3D untuk TikTok & Shorts Gratis 100% Pakai Google Antigravity](https://img.youtube.com/vi/cN5cmvm318U/maxresdefault.jpg)](https://youtu.be/cN5cmvm318U)
+
+> 🎬 **[Watch on YouTube: Cara Bikin Video Animasi Roblox 3D untuk TikTok & Shorts Gratis 100% Pakai Google Antigravity](https://youtu.be/cN5cmvm318U)**
+
 ---
 
 ## 1-Prompt Install in Antigravity (Recommended)

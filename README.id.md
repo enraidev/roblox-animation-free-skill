@@ -8,6 +8,14 @@ Plugin & kumpulan skill studio animasi **100% Gratis & Lokal** karya **Enrai (`e
 
 Ubah file **suara TTS / voiceover** apa pun (atau sekadar teks/ide cerita) langsung menjadi video jadi ukuran **TikTok / Shorts / Reels `1080×1920` (9:16)** yang di-render penuh di PC/laptop kamu memakai `Three.js`, headless Chrome, dan `Remotion` — **tanpa API berbayar, tanpa watermark, tanpa langganan AI video generator**.
 
+## Tutorial & Demo
+
+Tonton video tutorial lengkap dan demonya di YouTube:
+
+[![Cara Bikin Video Animasi Roblox 3D untuk TikTok & Shorts Gratis 100% Pakai Google Antigravity](https://img.youtube.com/vi/cN5cmvm318U/maxresdefault.jpg)](https://youtu.be/cN5cmvm318U)
+
+> 🎬 **[Tonton di YouTube: Cara Bikin Video Animasi Roblox 3D untuk TikTok & Shorts Gratis 100% Pakai Google Antigravity](https://youtu.be/cN5cmvm318U)**
+
 ---
 
 ## Cara Install Super Gampang di Antigravity (Cukup 1 Kalimat!)
