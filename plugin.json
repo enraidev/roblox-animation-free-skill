@@ -1,0 +1,18 @@
+{
+  "name": "roblox-animation-free-skill",
+  "displayName": "Roblox Animation Free Skill",
+  "version": "1.0.0",
+  "description": "Free all-in-one local TikTok 9:16 (1080x1920) animation studio by Enrai (enraidev) with 5 instant styles: Roblox 3D (/roblox3d), Roblox 3D Town Story (/roblox-story), 2D Vintage Cartoon (/vintage2d), Vox Paper Collage (/vox-collage), and Vox Archival Dossier (/vox-dossier). Upload any TTS voiceover and get a finished TikTok MP4 automatically.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Enrai (enraidev)",
+    "url": "https://github.com/enraidev"
+  },
+  "homepage": "https://github.com/enraidev/roblox-animation-free-skill",
+  "repository": "https://github.com/enraidev/roblox-animation-free-skill",
+  "suggestedPrompts": [
+    "/roblox3d Buatkan video animasi Roblox 3D ukuran TikTok dari file suara TTS ini",
+    "/roblox-story Buatkan video cerita kota Roblox 3D ukuran TikTok dari TTS ini",
+    "/vintage2d Buatkan animasi kartun 2D vintage ukuran TikTok dari suara TTS ini"
+  ]
+}

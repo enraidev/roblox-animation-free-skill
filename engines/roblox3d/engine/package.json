@@ -1,0 +1,10 @@
+{
+  "name": "roblox-animation-free-skill-roblox3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "three": "0.170.0",
+    "puppeteer-core": "23.10.4"
+  }
+}

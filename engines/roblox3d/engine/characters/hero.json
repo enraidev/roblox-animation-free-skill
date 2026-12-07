@@ -1,0 +1,15 @@
+{
+  "name": "Max",
+  "skin": "#F2C94C",
+  "shirt": "#2F80ED",
+  "pants": "#27AE60",
+  "hair": "messy",
+  "hair_color": "#5B3A1E",
+  "face": "kid",
+  "sleeves": "short",
+  "extras": ["glasses"],
+  "logo": null,
+  "stripe": null,
+  "shoes": null,
+  "scale": 1
+}
